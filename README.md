@@ -16,7 +16,7 @@ No Dock icon, no network access, nothing collected.
 
 ## Download
 
-Each release has one disk image, `Tuckbar-<version>.dmg`. It runs on macOS 14 Sonoma through macOS 26, on Apple silicon and Intel. It is signed with a Developer ID and notarized by Apple.
+Each release has one disk image, `Tuckbar-<version>.dmg`. It runs on macOS 14 Sonoma and later, on Apple silicon and Intel. It is signed with a Developer ID and notarized by Apple.
 
 The "Source code" links GitHub adds to every release only contain this README and the licence. The app is the `.dmg`.
 
@@ -27,10 +27,6 @@ The "Source code" links GitHub adds to every release only contain this README an
 3. Click the chevron.
 
 Right-click the chevron for Settings and Quit. Opening Tuckbar again from Finder or Spotlight also shows Settings.
-
-## macOS 27
-
-macOS has no way for an app to hide another app's menu bar icon. Tuckbar makes the divider very wide, which pushes the icons to its left past the edge of the screen. macOS 27 changed how the menu bar lays out icons, and this no longer hides anything there.
 
 ## About this repository
 
