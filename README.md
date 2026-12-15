@@ -32,10 +32,6 @@ Right-click the chevron for Settings and Quit. Opening Tuckbar again from Finder
 
 macOS has no way for an app to hide another app's menu bar icon. Tuckbar makes the divider very wide, which pushes the icons to its left past the edge of the screen. macOS 27 changed how the menu bar lays out icons, and this no longer hides anything there.
 
-## Credit
-
-The idea and the wide-divider technique come from [Hidden Bar](https://github.com/consolelabs/hidden) by Dwarves Foundation and Console Labs (MIT). Tuckbar is a separate app and contains none of its code.
-
 ## About this repository
 
 This repository hosts releases only. The source code is not public, and issues and pull requests are turned off.
