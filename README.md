@@ -4,6 +4,8 @@ A Mac menu-bar app that hides the menu bar icons you don't need to see.
 
 **[Download the latest version](https://github.com/ozgurdesign/tuckbar/releases/latest)** · [ozgur.ca](https://ozgur.ca/projects/tuckbar)
 
+![Tuckbar for macOS](screenshots/tuckbar.gif)
+
 ## What it does
 
 Click the chevron in the menu bar to hide every icon left of its divider, and click it again to bring them back. They hide again on their own after 10 seconds, or after a delay you set. Settings can also show them when the pointer rests near the chevron, and add a second divider whose icons only come back with an Option-click. Right-click the chevron for **Settings** and **Quit**.
